@@ -1,6 +1,8 @@
 # Knowledge Base Activity Log
 
 ## 2026-12-01
+- **Preserve Next.js Image Cache Across CI/CD Deploys (`.github/workflows/deploy.yml`)**:
+  - Removed `rm -rf .next/cache/images` from `.github/workflows/deploy.yml` so frequent frontend deployments preserve the warm `.next/cache/images` disk cache on the VPS (the hero image already bypasses stale keys via its content-hashed static import). Updated [[bugs/nextjs-image-0byte-cache-poisoning]], [[deploy/cicd-vps-pipeline]], and [[frontend/image-delivery-optimization]].
 - **Fix Homepage Hero Image Missing on Windows 1920px & iPhone 7 (`HeroVisuals.tsx`, `hero-fitness.webp`, `frontend/package.json`, `.github/workflows/deploy.yml`)**:
   - Diagnosed why `/images/hero-fitness.webp` rendered on MacBook 1440px Retina (`w=828`, `37,962` bytes) while failing to render on Windows 1920px (125%–150% scaling) and iPhone 7 (2x DPR): both requested `/_next/image?url=%2Fimages%2Fhero-fitness.webp&w=640&q=70`, which returned `HTTP 200 OK` with `0` bytes (`X-Nextjs-Cache: HIT`, `ETag: 47DEQpj8HBSa+-TImW+5JCeuQeRkm5NMpJWZG3hSuFU=`) cached for 30 days (`minimumCacheTTL: 2592000`) due to Next.js 14.1.3 `fetchInternalImage` forwarding `HEAD` requests / Squoosh fallback failures without `sharp`.
   - Converted `frontend/public/images/hero-fitness.webp` from a misnamed `650×433` JPEG (`74,556` bytes) to a genuine WebP (`58,446` bytes) and updated `frontend/src/components/hero/HeroVisuals.tsx` to use a static ES import (`heroFitnessImg`) so `/_next/image` resolves a content-hashed `/_next/static/media/...` path.

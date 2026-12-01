@@ -20,7 +20,8 @@
 1. **Installed `sharp@^0.33.5`** in `frontend/package.json` (compatible with Node `^18.17.0 || ^20.3.0 || >=21.0.0` and Ubuntu 20.04 glibc) so Next.js uses native `libvips` instead of Squoosh WASM.
 2. **Converted `frontend/public/images/hero-fitness.webp`** to a genuine `650×433` WebP file (`58,446` bytes).
 3. **Switched `HeroVisuals.tsx` to Static ES Import** (`import heroFitnessImg from "../../../public/images/hero-fitness.webp"`), generating content-hashed `/_next/static/media/hero-fitness.<hash>.webp` URLs that bypass any stale/poisoned `.next/cache/images` keys on deployment.
-4. **Cleared `.next/cache/images` on Frontend Deploys** in `.github/workflows/deploy.yml` (`rm -rf .next/cache/images` after `npm run build` and before `pm2 restart fitway-frontend`).
+4. **Preserve Warm Image Cache Across Deploys**:
+   - Unconditional `rm -rf .next/cache/images` was removed from `.github/workflows/deploy.yml` so frequent frontend deploys keep `.next/cache/images` warm. Because `HeroVisuals.tsx` uses a content-hashed static import, it automatically gets a fresh cache key; if legacy 0-byte entries remain on other routes from before `sharp` was installed, run `rm -rf /var/www/FitWay/frontend/.next/cache/images` once over SSH.
 
 ## Related Notes
 - [[frontend/image-delivery-optimization]]

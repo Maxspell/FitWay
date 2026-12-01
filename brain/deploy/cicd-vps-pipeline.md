@@ -19,7 +19,6 @@ GitHub Actions (appleboy/ssh-action)
   ├── [CHANGED_FILES contains 'frontend/']
   │     ├── npm install (if package.json changed)
   │     ├── npm run build (Next.js SSG/ISR)
-  │     ├── rm -rf .next/cache/images (prevent stale 0-byte image cache)
   │     └── pm2 restart fitway-frontend
   │
   └── [CHANGED_FILES contains 'backend/']
