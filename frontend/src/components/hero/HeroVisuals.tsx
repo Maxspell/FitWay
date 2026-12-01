@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Activity, Flame, Heart, CheckCircle2, TrendingUp } from "lucide-react";
 import Image from "next/image";
+import heroFitnessImg from "../../../public/images/hero-fitness.webp";
 
 export default function HeroVisuals() {
   return (
@@ -12,7 +13,7 @@ export default function HeroVisuals() {
         <div className="hidden md:block absolute inset-0 bg-[#FF8C00]/20 blur-[100px] rounded-full -z-10" aria-hidden="true"></div>
         <div className="relative w-full h-full rounded-[32px] overflow-hidden border border-white/10 shadow-2xl">
           <Image
-            src="/images/hero-fitness.webp"
+            src={heroFitnessImg}
             alt="Fitness Training"
             fill
             sizes="(max-width: 1023px) 300px, 380px"

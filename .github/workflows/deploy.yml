@@ -36,6 +36,8 @@ jobs:
 
               npm run build
 
+              rm -rf .next/cache/images
+
               pm2 restart fitway-frontend
 
               cd /var/www/FitWay

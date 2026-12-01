@@ -1,5 +1,12 @@
 # Knowledge Base Activity Log
 
+## 2026-12-01
+- **Fix Homepage Hero Image Missing on Windows 1920px & iPhone 7 (`HeroVisuals.tsx`, `hero-fitness.webp`, `frontend/package.json`, `.github/workflows/deploy.yml`)**:
+  - Diagnosed why `/images/hero-fitness.webp` rendered on MacBook 1440px Retina (`w=828`, `37,962` bytes) while failing to render on Windows 1920px (125%–150% scaling) and iPhone 7 (2x DPR): both requested `/_next/image?url=%2Fimages%2Fhero-fitness.webp&w=640&q=70`, which returned `HTTP 200 OK` with `0` bytes (`X-Nextjs-Cache: HIT`, `ETag: 47DEQpj8HBSa+-TImW+5JCeuQeRkm5NMpJWZG3hSuFU=`) cached for 30 days (`minimumCacheTTL: 2592000`) due to Next.js 14.1.3 `fetchInternalImage` forwarding `HEAD` requests / Squoosh fallback failures without `sharp`.
+  - Converted `frontend/public/images/hero-fitness.webp` from a misnamed `650×433` JPEG (`74,556` bytes) to a genuine WebP (`58,446` bytes) and updated `frontend/src/components/hero/HeroVisuals.tsx` to use a static ES import (`heroFitnessImg`) so `/_next/image` resolves a content-hashed `/_next/static/media/...` path.
+  - Added `sharp@^0.33.5` to `frontend/package.json` (and `package-lock.json`) for native `libvips` image optimization on the VPS, updated `.github/workflows/deploy.yml` to run `rm -rf .next/cache/images` on frontend builds, and verified `npm run lint`, `npm run build`, and live `next start` responses across `w=256..1080`.
+  - Documented in [[bugs/nextjs-image-0byte-cache-poisoning]], updated [[frontend/image-delivery-optimization]], [[deploy/cicd-vps-pipeline]], and registered in [[index]].
+
 ## 2026-11-28
 - **Google Indexing API Submission for Published Calorie Deficit Water Weight Article (`scripts/indexing/index.js`)**:
   - Verified Strapi production publication (`id=177`, `documentId=tk105i4flltdh6stjq5ndwwj`, `publishedAt=2026-11-27T23:32:32.047Z`, WebP cover `/uploads/gain_weight_first_week_calorie_deficit_8657b50f96.webp`) and live `HTTP/1.1 200 OK` on `https://fitway.best/blog/gain-weight-first-week-calorie-deficit`.

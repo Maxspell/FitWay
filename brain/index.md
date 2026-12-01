@@ -64,6 +64,7 @@
 - [[deploy/nextjs-build-failure]] — Handling missing .next manifests and 502 errors.
 
 ## 🐛 Bugs & Gotchas
+- [[bugs/nextjs-image-0byte-cache-poisoning]] — Next.js 14 `_next/image` 0-byte cache poisoning with `minimumCacheTTL`, missing `sharp`, and misnamed hero WebP fix.
 - [[bugs/stat-counter-decimal-truncation]] — Срез дробной части рейтинга (`Math.floor`) и предотвращение spring-овершута в счетчике `StatCounter` при анимациях Framer Motion.
 - [[bugs/schema-review-itemreviewed-parent-node]] — Предупреждение Google Search Console («Вбудований об’єкт <parent_node> не може містити поле itemReviewed»): конфликт иерархии Schema.org Review внутри Organization.
 - [[bugs/twitter-embed-video-403-hydration]] — Twitter/X видео 403 Forbidden (Cloudflare anti-hotlinking) и устранение ошибок гидратации React (#418, #423) при встраивании твитов.

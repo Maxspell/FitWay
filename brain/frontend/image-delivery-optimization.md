@@ -62,6 +62,13 @@
 
 ---
 
+## Update (2026-12-01): Static Import, Genuine WebP & `sharp` Fix for 0-Byte `_next/image` Cache
+- Converted `frontend/public/images/hero-fitness.webp` from a misnamed JPEG (`74,556` bytes) into a genuine `650×433` WebP (`58,446` bytes).
+- Switched `frontend/src/components/hero/HeroVisuals.tsx` to a static ES import (`heroFitnessImg`) so `/_next/image` uses content-hashed `/_next/static/media/hero-fitness.<hash>.webp` URLs instead of stale cached keys.
+- Added `sharp@^0.33.5` to `frontend/package.json` to replace the slow Squoosh WASM fallback in production, and updated `.github/workflows/deploy.yml` to wipe `.next/cache/images` on frontend deploys. See [[bugs/nextjs-image-0byte-cache-poisoning]].
+
+---
+
 ## Ссылки на связанные документы
 - [[frontend/performance-third-party-scripts]] — Аудит производительности Lighthouse, нагрузка на main-thread и сторонние скрипты.
 - [[frontend/responsive-layout]] — Mobile-first сетки и адаптивность компонентов.
