@@ -33,7 +33,7 @@ export default function HeroVisuals() {
         initial={{ opacity: 0, x: 50, y: -20 }}
         animate={{ opacity: 1, x: 0, y: 0 }}
         transition={{ duration: 0.8, delay: 0.2 }}
-        className="absolute top-10 right-0 lg:-right-10 z-20"
+        className="absolute top-10 right-0 z-20"
       >
         <div className="bg-[#1B2B3B]/80 backdrop-blur-xl border border-white/10 p-4 rounded-2xl shadow-xl flex items-center gap-4 min-w-[200px]">
           <div className="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center text-green-500">
@@ -54,7 +54,7 @@ export default function HeroVisuals() {
         initial={{ opacity: 0, x: -50, y: 50 }}
         animate={{ opacity: 1, x: 0, y: 0 }}
         transition={{ duration: 0.8, delay: 0.4 }}
-        className="absolute bottom-20 left-0 lg:-left-12 z-20"
+        className="absolute bottom-20 left-0 lg:-left-6 z-20"
       >
         <div className="bg-[#1B2B3B]/80 backdrop-blur-xl border border-white/10 p-4 rounded-2xl shadow-xl flex flex-col gap-2 min-w-[160px]">
           <div className="flex items-center gap-3">
@@ -89,7 +89,7 @@ export default function HeroVisuals() {
           damping: 20,
           delay: 0.6 
         }}
-        className="absolute top-1/2 -right-4 lg:-right-8 z-20"
+        className="absolute top-1/2 right-0 z-20"
       >
         <div className="bg-[#1B2B3B]/80 backdrop-blur-xl border border-white/10 p-3 rounded-full shadow-xl flex items-center gap-3 pr-5">
           <div className="w-10 h-10 bg-red-500/20 rounded-full flex items-center justify-center text-red-500 animate-pulse">

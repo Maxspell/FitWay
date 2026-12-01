@@ -210,7 +210,7 @@ const Navbar = () => {
           {/* Premium Desktop Tools Dropdown */}
           <div
             aria-hidden={!isToolsOpen}
-            className={`absolute top-full left-0 pt-2 z-50 w-[450px] transition-[opacity,transform,visibility] duration-200 ease-out ${
+            className={`absolute top-full right-0 pt-2 z-50 w-[450px] max-w-[calc(100vw-2rem)] transition-[opacity,transform,visibility] duration-200 ease-out ${
               isToolsOpen
                 ? "opacity-100 translate-y-0 visible pointer-events-auto"
                 : "opacity-0 translate-y-2 invisible pointer-events-none"
@@ -336,7 +336,7 @@ const Navbar = () => {
           {/* Premium Desktop Authors Dropdown */}
           <div
             aria-hidden={!isAuthorsOpen}
-            className={`absolute top-full left-0 pt-2 z-50 w-[420px] transition-[opacity,transform,visibility] duration-200 ease-out ${
+            className={`absolute top-full right-0 pt-2 z-50 w-[420px] max-w-[calc(100vw-2rem)] transition-[opacity,transform,visibility] duration-200 ease-out ${
               isAuthorsOpen
                 ? "opacity-100 translate-y-0 visible pointer-events-auto"
                 : "opacity-0 translate-y-2 invisible pointer-events-none"

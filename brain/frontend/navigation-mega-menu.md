@@ -25,6 +25,7 @@
 - **Слушатели закрытия**: Меню автоматически закрывается при клике вне области (`useRef` + `mousedown`) и при смене маршрута (`usePathname`).
 
 ### 2. Геометрия и позиционирование
+- **Update (2026-12-01) — Right-Aligned Dropdowns (`right-0`)**: Because both `Tools` (`w-[450px]`) and `Authors` (`w-[420px]`) sit near the right edge of the header (`justify-between`), `left-0` caused both panels to overflow past the right edge of `.container` and clip at `1024px–1536px` viewports (including `1920px` Windows laptops at `125%` scaling). Both dropdowns now use `right-0` with `max-w-[calc(100vw-2rem)]` so they expand inward and never clip on any desktop width (`768px+`). See [[frontend/responsive-layout]].
 - **Выравнивание по левому краю ссылки (`left-0`)**: Выпадающий контейнер строго выровнен по вертикальной оси ссылки "Tools", создавая чистую визуальную линию.
 - **Ширина**: `w-[460px]`, что обеспечивает достаточное пространство для отображения заголовков, описаний и бейджей категорий в одну строку без переносов.
 - **Центрированный верхний неоновый акцент**:

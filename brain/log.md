@@ -1,6 +1,12 @@
 # Knowledge Base Activity Log
 
 ## 2026-12-01
+- **Cap Site Container at `1280px` & Fix Clipped Navbar Dropdowns / Hero Floating Cards (`tailwind.config.ts`, `globals.css`, `Navbar.tsx`, `HeroVisuals.tsx`)**:
+  - Diagnosed edge-to-edge layout stretching and right-edge clipping on `1920×1080` Windows laptops (`125%` OS scaling = `1536px` CSS width matching Tailwind's default `2xl: 1536px`, `150%` = `1280px` matching `xl: 1280px`, leaving only `px-4` `16px` margins).
+  - Configured `theme.container` in `frontend/tailwind.config.ts` (`center: true`, `screens` capped at `1280px` for `xl` and `2xl`, `padding` `1rem`/`1.5rem`/`2rem`) and added `.container.px-4` `2rem` padding at `>= 1024px` in `frontend/src/app/globals.css`.
+  - Switched `Tools` (`w-[450px]`) and `Authors` (`w-[420px]`) desktop mega-dropdowns in `frontend/src/components/Navbar.tsx` from `left-0` to `right-0 max-w-[calc(100vw-2rem)]` so right-side header menus expand inward without clipping.
+  - Updated floating card offsets in `frontend/src/components/hero/HeroVisuals.tsx` (`right-0` for Weekly Progress and Heart Rate, `lg:-left-6` for Calories) to stay within column bounds across all breakpoints. Verified `npm run lint`, `npm run build`, and compiled CSS rules.
+  - Updated [[frontend/responsive-layout]] and [[frontend/navigation-mega-menu]].
 - **Preserve Next.js Image Cache Across CI/CD Deploys (`.github/workflows/deploy.yml`)**:
   - Removed `rm -rf .next/cache/images` from `.github/workflows/deploy.yml` so frequent frontend deployments preserve the warm `.next/cache/images` disk cache on the VPS (the hero image already bypasses stale keys via its content-hashed static import). Updated [[bugs/nextjs-image-0byte-cache-poisoning]], [[deploy/cicd-vps-pipeline]], and [[frontend/image-delivery-optimization]].
 - **Fix Homepage Hero Image Missing on Windows 1920px & iPhone 7 (`HeroVisuals.tsx`, `hero-fitness.webp`, `frontend/package.json`, `.github/workflows/deploy.yml`)**:
