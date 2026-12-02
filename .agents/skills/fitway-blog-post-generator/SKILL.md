@@ -87,7 +87,7 @@ description: "AI Blog Content Architect для проекта FitWay. Генер
 Полная схема в `references/json-schema.md`. Критичные правила:
 
 **Структура JSON:**
-- `title`: 50–100 символов, содержит primary keyword, **без суффикса `| FitWay`**
+- `title`: 45–55 символов (оптимально 50–54, чтобы с суффиксом ` | FitWay` [+9 симв.] итог в SERP не превышал 62–64 символа и не обрезался; hard limit БД Strapi: 100), содержит primary keyword, **без суффикса `| FitWay`**
 - `slug`: lowercase, kebab-case, без стоп-слов, максимум 60 символов
 - `content`: Markdown, 1200–1800 слов (считая таблицы и FAQ)
 - `excerpt`: 120–160 символов, meta description
@@ -172,7 +172,7 @@ description: "AI Blog Content Architect для проекта FitWay. Генер
 - [ ] уникальность: slug и тема проверены по `existing-posts.md`, пересечений нет
 - [ ] учтены запросы striking distance из `brain/data/gsc-latest.json` (если применимо)
 - [ ] **пройдена полная вычитка по скиллу `humanizer`**: нет "Not X but Y", нет "Let's dive in", нет "crucial/delve/pivotal/testament/landscape", нет декоративных триад, убран навязчивый bold в буллетах
-- [ ] `title` 50–100 символов, содержит keyword, без дубля `| FitWay`
+- [ ] `title` 45–55 символов (чтобы с ` | FitWay` было ≤ 64), содержит keyword, без дубля `| FitWay`
 - [ ] `slug` lowercase kebab-case, уникальный, без стоп-слов, до 60 символов
 - [ ] `content` Markdown, 1200–1800 слов, есть H2, списки
 - [ ] в `content` минимум 1 Markdown-таблица

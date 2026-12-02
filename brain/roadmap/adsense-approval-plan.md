@@ -109,7 +109,7 @@
 - [ ] **Publish 2 Long-Tail/VS articles + 1 workout per week (de-duplicated against `existing-posts.md` / `existing-workouts.md`)**:
   - ~~*Mifflin-St Jeor vs Harris-Benedict: Which Calorie Formula Is More Accurate?*~~ *(published 2026-11-26, indexed)*
   - ~~*Why You Gain Weight in the First Week of a Calorie Deficit (Water & Glycogen Science)*~~ *(published 2026-11-28, submitted to Indexing API)*
-  - *Ankle Mobility Drills for Deeper Squats: 5-Minute Pre-Lift Routine*
+  - ~~*Ankle Mobility Drills for Deeper Squats: 5-Minute Pre-Lift Routine*~~ *(published 2026-11-28 as "Ankle Mobility Drills for Deeper Squats (5-Min Plan)", submitted to Indexing API)*
   - *Romanian Deadlift (RDL) vs Conventional Deadlift: Muscles Worked & Which to Choose*
   - *Creatine Monohydrate vs Creatine HCL: Absorption, Bloating & Cost Comparison*
   - ~~Workout: *15-Minute Desk Worker Mobility & Lower Back Relief Routine* (no equipment)~~ *(published 2026-11-27, indexed)*

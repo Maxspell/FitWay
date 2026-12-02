@@ -6,7 +6,7 @@ Strapi collection: `posts` | Content-Type: `api::post.post`
 
 | Поле         | Тип        | Обязательное | Ограничения                             | В JSON? |
 |--------------|------------|:------------:|-----------------------------------------|:-------:|
-| `title`      | string     | да           | maxLength: 100, без суффикса `\| FitWay` | да      |
+| `title`      | string     | да           | 45–55 символов (с `\| FitWay` ≤ 64; Strapi maxLength: 100), без суффикса `\| FitWay` | да      |
 | `slug`       | string     | да           | unique: true, до 60 символов            | да      |
 | `content`    | richtext   | да           | Markdown, 1200-1800 слов                | да      |
 | `excerpt`    | text       | да           | 120-160 символов, meta description      | да      |

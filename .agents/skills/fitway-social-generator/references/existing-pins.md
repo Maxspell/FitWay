@@ -1,7 +1,7 @@
 # Existing Pins Registry (`https://www.pinterest.com/fitway_best/`)
 
 Реестр опубликованных пинов на официальном Pinterest-профиле FitWay.
-Последняя сверка: 2026-11-27. Всего опубликовано пинов: **7** (на **5** досках).
+Последняя сверка: 2026-11-28. Всего опубликовано пинов: **10** (на **5** досках).
 
 ---
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Опубликованные пины (7)
+## Опубликованные пины (10)
 
 | # | Pin Title | Board | Target URL (без UTM) | UTM Campaign | Визуальный формат и угол (чтобы не повторять) |
 |:-:|:---|:---|:---|:---|:---|
@@ -30,3 +30,6 @@
 | 5 | **Daily Macro Calculator: Calculate Protein, Carbs & Fats [Free Tool]** | `Fitness Calculators & Tools` | `/tools/macro-calculator` | `macro_calc_pin1` | 3 стековых карточки (`PROTEIN 1.8-2.2g/kg`, `CARBS`, `FATS`) со шкалами и иконками (`pin/241224123789891104`) |
 | 6 | **How Much Protein to Build Muscle? Daily Chart by Body Weight** | `Nutrition & Macro Tracking` | `/blog/how-much-protein-build-muscle` | `protein_chart_pin6` | Body-Weight Protein Reference Chart (`0.7-1.0g/lb` / `140-210 lbs`) (опубликован вручную) |
 | 7 | **Creatine Monohydrate Dosage: How Much to Take Daily (Science)** | `Nutrition & Macro Tracking` | `/blog/creatine-benefits-dosage-who-should-take` | `creatine_dosage_pin7` | Dosing Protocol & Form Comparison Card (`3-5g/day`, monohydrate vs HCL) (опубликован вручную) |
+| 8 | **Ideal Body Weight Calculator: 4 Clinical Formulas & Height Chart** | `Fitness Calculators & Tools` | `/tools/ideal-weight-calculator` | `ideal_weight_calc_pin8` | Clinical Formula Comparison & Height-Weight Chart (`5'2"`–`6'2"`, Devine/Robinson/Miller/Hamwi) (`pin/241224123789985553`) |
+| 9 | **Free BMI Calculator & WHO Healthy Weight Chart (Athlete Guide)** | `Fitness Calculators & Tools` | `/tools/bmi-calculator` | `bmi_calc_pin9` | WHO BMI Scale (`<18.5` to `30.0+`) & Athlete Paradox Comparison Card (`pin/241224123789985565`) |
+| 10 | **Calorie Deficit for Weight Loss: Activity Multipliers & Safe Cut** | `Calorie Deficit & Fat Loss` | `/blog/calorie-deficit-how-to-calculate` | `calorie_deficit_guide_pin10` | TDEE Activity Multiplier Table (`1.20x`–`1.725x`) & 3 Safe Fat Loss Rules (`pin/241224123789985568`) |

@@ -30,6 +30,57 @@
       "scheduled_for": "2026-11-30T15:00:00Z",
       "published_manually": true,
       "published_at": "2026-11-27T18:09:00Z"
+    },
+    {
+      "id": "ideal-weight-calc-pin8",
+      "status": "published",
+      "board": "Fitness Calculators & Tools",
+      "board_id": "241224192480482465",
+      "title": "Ideal Body Weight Calculator: 4 Clinical Formulas & Height Chart",
+      "description": "Ideal body weight calculator by height and frame. Compare the Devine, Robinson, Miller, and Hamwi clinical formulas side by side against the WHO healthy BMI range (18.5 to 24.9). Check reference weights from 5'0\" to 6'4\" for men and women, plus how wrist size shifts your frame target by 10%. Run your free ideal body weight calculation at fitway.best. #idealweight #bodyweightchart #fitnesstools",
+      "alt_text": "Dark-mode FitWay chart comparing ideal body weight by height from 5'2\" to 6'2\" using Devine, Robinson, and WHO healthy ranges",
+      "link": "https://fitway.best/tools/ideal-weight-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=ideal_weight_calc_pin8",
+      "image": "ideal-weight-calc-pin8.jpg",
+      "visual_angle": "Clinical Formula Comparison & Height-Weight Chart (Devine, Robinson, Miller, Hamwi)",
+      "scheduled_for": "2026-11-30T15:00:00Z",
+      "published_pin_id": "241224123789985553",
+      "pin_url": "https://www.pinterest.com/pin/241224123789985553/",
+      "published_manually": true,
+      "published_at": "2026-11-28T14:27:00Z"
+    },
+    {
+      "id": "bmi-calculator-pin9",
+      "status": "published",
+      "board": "Fitness Calculators & Tools",
+      "board_id": "241224192480482465",
+      "title": "Free BMI Calculator & WHO Healthy Weight Chart (Athlete Guide)",
+      "description": "Free BMI calculator using official WHO categories. See where your Body Mass Index lands from underweight (<18.5) to normal (18.5 to 24.9) and overweight (25.0 to 29.9). Because skeletal muscle is about 18% denser than fat, lifters often score high on BMI despite low body fat. Pair your BMI check with waist-to-height ratio and daily calorie targets at fitway.best. #bmicalculator #bodycomposition #healthtools",
+      "alt_text": "Dark-mode FitWay BMI calculator infographic showing WHO Body Mass Index brackets and why muscle mass affects BMI scores",
+      "link": "https://fitway.best/tools/bmi-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=bmi_calc_pin9",
+      "image": "bmi-calculator-pin9.jpg",
+      "visual_angle": "WHO BMI Scale & The Athlete Paradox Comparison Card",
+      "scheduled_for": "2026-12-02T15:00:00Z",
+      "published_pin_id": "241224123789985565",
+      "pin_url": "https://www.pinterest.com/pin/241224123789985565/",
+      "published_manually": true,
+      "published_at": "2026-11-28T14:33:00Z"
+    },
+    {
+      "id": "calorie-deficit-guide-pin10",
+      "status": "published",
+      "board": "Calorie Deficit & Fat Loss",
+      "board_id": "241224192480482477",
+      "title": "Calorie Deficit for Weight Loss: Activity Multipliers & Safe Cut",
+      "description": "Calorie deficit for weight loss made practical. Pick the right TDEE activity multiplier (1.2x sedentary to 1.725x very active) so you stop overestimating daily burn. Then cut 300 to 500 kcal below maintenance, keep protein at 1.6 to 2.2g per kg to protect lean muscle, and track your 7-day rolling weight average. Read the worked example and full guide at fitway.best. #caloriedeficit #fatloss #tdee",
+      "alt_text": "Dark-mode FitWay infographic listing TDEE activity multipliers from 1.2 to 1.725 and three safe calorie deficit rules",
+      "link": "https://fitway.best/blog/calorie-deficit-how-to-calculate?utm_source=pinterest&utm_medium=social&utm_campaign=calorie_deficit_guide_pin10",
+      "image": "calorie-deficit-guide-pin10.jpg",
+      "visual_angle": "TDEE Activity Multiplier Table & 3 Safe Fat Loss Rules",
+      "scheduled_for": "2026-12-04T15:00:00Z",
+      "published_pin_id": "241224123789985568",
+      "pin_url": "https://www.pinterest.com/pin/241224123789985568/",
+      "published_manually": true,
+      "published_at": "2026-11-28T14:33:30Z"
     }
   ]
 }
