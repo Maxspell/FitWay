@@ -37,10 +37,15 @@ def find_credentials(custom_path=None) -> Path:
     cred_dir = project_root / "credentials"
 
     if cred_dir.exists():
-        json_files = list(cred_dir.glob("*.json"))
-        if json_files:
-            # Return the first or most recently modified key
-            return sorted(json_files, key=lambda f: f.stat().st_mtime, reverse=True)[0]
+        json_files = sorted(cred_dir.glob("*.json"), key=lambda f: f.stat().st_mtime, reverse=True)
+        for f in json_files:
+            try:
+                with open(f, "r", encoding="utf-8") as kf:
+                    data = json.load(kf)
+                    if data.get("type") == "service_account":
+                        return f
+            except Exception:
+                continue
 
     raise FileNotFoundError(
         f"No JSON key found in {cred_dir}. Please place your service account JSON file in the credentials/ directory."

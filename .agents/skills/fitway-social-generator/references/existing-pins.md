@@ -1,7 +1,7 @@
 # Existing Pins Registry (`https://www.pinterest.com/fitway_best/`)
 
 Реестр опубликованных пинов на официальном Pinterest-профиле FitWay.
-Последняя сверка: 2026-11-28. Всего опубликовано пинов: **10** (на **5** досках).
+Последняя сверка: 2026-12-03. Всего опубликовано пинов: **14** (на **5** досках).
 
 ---
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Опубликованные пины (10)
+## Опубликованные пины (14)
 
 | # | Pin Title | Board | Target URL (без UTM) | UTM Campaign | Визуальный формат и угол (чтобы не повторять) |
 |:-:|:---|:---|:---|:---|:---|
@@ -33,3 +33,10 @@
 | 8 | **Ideal Body Weight Calculator: 4 Clinical Formulas & Height Chart** | `Fitness Calculators & Tools` | `/tools/ideal-weight-calculator` | `ideal_weight_calc_pin8` | Clinical Formula Comparison & Height-Weight Chart (`5'2"`–`6'2"`, Devine/Robinson/Miller/Hamwi) (`pin/241224123789985553`) |
 | 9 | **Free BMI Calculator & WHO Healthy Weight Chart (Athlete Guide)** | `Fitness Calculators & Tools` | `/tools/bmi-calculator` | `bmi_calc_pin9` | WHO BMI Scale (`<18.5` to `30.0+`) & Athlete Paradox Comparison Card (`pin/241224123789985565`) |
 | 10 | **Calorie Deficit for Weight Loss: Activity Multipliers & Safe Cut** | `Calorie Deficit & Fat Loss` | `/blog/calorie-deficit-how-to-calculate` | `calorie_deficit_guide_pin10` | TDEE Activity Multiplier Table (`1.20x`–`1.725x`) & 3 Safe Fat Loss Rules (`pin/241224123789985568`) |
+| 11 | **Mifflin-St Jeor vs Harris-Benedict: Most Accurate BMR Formula** | `Nutrition & Macro Tracking` | `/blog/mifflin-st-jeor-vs-harris-benedict` | `mifflin_bmr_pin11` | 2-Column BMR Formula Comparison (`78%` accuracy vs `+100..290` kcal bias) (`pin/241224123790015708`) |
+| 12 | **Gain Weight First Week of a Calorie Deficit? 5 Science Reasons** | `Calorie Deficit & Fat Loss` | `/blog/gain-weight-first-week-calorie-deficit` | `water_weight_deficit_pin12` | Myth vs Science Card & 5 Water Retention Triggers (`pin/241224123790015709`) |
+| 13 | **Ankle Mobility Drills for Deeper Squats: 5-Minute Pre-Lift Plan** | `Stretching & Mobility Routines` | `/blog/ankle-mobility-drills-deeper-squats` | `ankle_mobility_pin13` | 30-Sec Wall Test (`10-13 cm`) + 4-Drill Pre-Squat Sequence (`pin/241224123790015706`) |
+| 14 | **Desk Worker Mobility Routine: 15-Min Lower Back & Hip Relief** | `Stretching & Mobility Routines` | `/workouts/desk-worker-mobility-lower-back-hip-routine` | `desk_mobility_workout_pin14` | 6-Drill No-Equipment Desk Reset Routine Card (`pin/241224123790015710`) |
+| 15 | **Romanian Deadlift vs Conventional: Which Builds More Muscle?** *(scheduled Dec 4)* | `Muscle Building & Hypertrophy` | `/blog/romanian-deadlift-vs-conventional-deadlift` | `rdl_vs_conventional_pin15` | Open-Loop EMG Teaser (Strength vs `+14%` Hamstring Stretch, Full Split & 1RM % on Site) (`scheduled-pin/4089661579808052736`) |
+| 16 | **Creatine Monohydrate vs HCL: Are You Overpaying 4x? (Study)** *(scheduled Dec 5)* | `Nutrition & Macro Tracking` | `/blog/creatine-monohydrate-vs-creatine-hcl` | `creatine_mono_vs_hcl_pin16` | Open-Loop Cost & Purity Teaser (`87.9%` vs `77%`, Stomach-Safe Fix on Site) (`scheduled-pin/4089666691221876352`) |
+| 17 | **4-Day Upper Lower Split vs 6-Day PPL: Why 4 Days Beats 6 Days** *(scheduled Dec 6)* | `Muscle Building & Hypertrophy` | `/blog/upper-lower-split-routine-hypertrophy-guide` | `upper_lower_split_pin17` | Open-Loop Split Teaser (4-Day vs 6-Day Recovery, Full A/B Tables on Site) (`scheduled-pin/4089672668072372992`) |
