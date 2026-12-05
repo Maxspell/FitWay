@@ -14,6 +14,11 @@ import {
   Calculator,
   ShieldCheck,
   Award,
+  Ruler,
+  Beef,
+  HeartPulse,
+  Flame,
+  TrendingUp,
 } from "lucide-react";
 
 export const TOOL_SUBITEMS = [
@@ -56,6 +61,54 @@ export const TOOL_SUBITEMS = [
     icon: Heart,
     badge: "Baseline",
     color: "text-purple-400 bg-purple-500/10 border-purple-500/20",
+  },
+  {
+    href: "/tools/body-fat-calculator",
+    label: "Body Fat Percentage",
+    desc: "U.S. Navy tape & Deurenberg BMI estimate with ACE norms",
+    icon: Ruler,
+    badge: "Body Comp",
+    color: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20",
+  },
+  {
+    href: "/tools/protein-intake-calculator",
+    label: "Daily Protein Intake",
+    desc: "ISSN protein grams & per-meal leucine distribution",
+    icon: Beef,
+    badge: "Nutrition",
+    color: "text-amber-400 bg-amber-500/10 border-amber-500/20",
+  },
+  {
+    href: "/tools/heart-rate-zone-calculator",
+    label: "Heart Rate Zones",
+    desc: "Karvonen 5-zone BPM & Zone 2 aerobic base target",
+    icon: HeartPulse,
+    badge: "Cardio",
+    color: "text-pink-400 bg-pink-500/10 border-pink-500/20",
+  },
+  {
+    href: "/tools/calorie-deficit-calculator",
+    label: "Calorie Deficit",
+    desc: "Fat loss calorie targets & weekly weight timeline",
+    icon: Flame,
+    badge: "Fat Loss",
+    color: "text-orange-400 bg-orange-500/10 border-orange-500/20",
+  },
+  {
+    href: "/tools/bench-press-1rm-calculator",
+    label: "Bench Press 1RM",
+    desc: "Bench max, strength standards & rep loading",
+    icon: Dumbbell,
+    badge: "Strength",
+    color: "text-red-400 bg-red-500/10 border-red-500/20",
+  },
+  {
+    href: "/tools/lean-bulk-calorie-calculator",
+    label: "Lean Bulk Calories",
+    desc: "Controlled calorie surplus for lean muscle gain",
+    icon: TrendingUp,
+    badge: "Muscle Gain",
+    color: "text-lime-400 bg-lime-500/10 border-lime-500/20",
   },
 ];
 
@@ -210,7 +263,7 @@ const Navbar = () => {
           {/* Premium Desktop Tools Dropdown */}
           <div
             aria-hidden={!isToolsOpen}
-            className={`absolute top-full right-0 pt-2 z-50 w-[450px] max-w-[calc(100vw-2rem)] transition-[opacity,transform,visibility] duration-200 ease-out ${
+            className={`absolute top-full right-0 pt-2 z-50 w-[640px] max-w-[calc(100vw-2rem)] transition-[opacity,transform,visibility] duration-200 ease-out ${
               isToolsOpen
                 ? "opacity-100 translate-y-0 visible pointer-events-auto"
                 : "opacity-0 translate-y-2 invisible pointer-events-none"
@@ -221,7 +274,7 @@ const Navbar = () => {
                   <div className="absolute top-0 left-1/2 -translate-x-1/2 w-48 h-1 bg-gradient-to-r from-transparent via-[#FF8C00]/40 to-transparent" />
 
                   {/* Header Link to All Tools Hub */}
-                  <div className="p-2.5 mb-1.5 rounded-xl bg-white/5 border border-white/5 flex items-center justify-between">
+                  <div className="p-2.5 mb-2 rounded-xl bg-white/5 border border-white/5 flex items-center justify-between">
                     <div className="flex items-center gap-3 min-w-0">
                       <div className="w-9 h-9 rounded-xl bg-[#FF8C00]/10 border border-[#FF8C00]/20 flex items-center justify-center text-[#FF8C00] shrink-0">
                         <Calculator className="w-4 h-4" />
@@ -230,8 +283,8 @@ const Navbar = () => {
                         <span className="text-xs font-bold text-white uppercase tracking-wider block">
                           Fitness Calculators Suite
                         </span>
-                        <span className="text-[11px] text-gray-400 block truncate">
-                          5 free science-backed calculation tools
+                        <span className="text-[11px] text-gray-300 block truncate">
+                          11 free science-backed calculation tools
                         </span>
                       </div>
                     </div>
@@ -240,13 +293,13 @@ const Navbar = () => {
                       onClick={() => setIsToolsOpen(false)}
                       className="text-xs font-bold text-[#FF8C00] hover:text-[#ff9d26] inline-flex items-center gap-1 group/hub transition-colors shrink-0 ml-2"
                     >
-                      <span>All Tools Hub</span>
+                      <span>View All 11 Tools</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover/hub:translate-x-0.5 transition-transform" />
                     </Link>
                   </div>
 
-                  {/* 5 Tools List */}
-                  <div className="grid grid-cols-1 gap-1">
+                  {/* 11 Tools 2-Column Grid */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
                     {TOOL_SUBITEMS.map((item) => {
                       const Icon = item.icon;
                       const isCurrent = pathname === item.href;

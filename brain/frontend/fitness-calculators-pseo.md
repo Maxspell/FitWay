@@ -55,6 +55,12 @@ flowchart TD
 | **Macro Splitter (P/F/C)** | `/tools/macro-calculator` | `MacroCalculator.tsx` | Стандарты ISSN (International Society of Sports Nutrition): 1.6–2.2 г белка на кг веса тела, процентные и граммовые сплиты для похудения, поддержания и набора массы, разбивка по приемам пищи. |
 | **One-Rep Max (1RM)** | `/tools/one-rep-max-calculator` | `OneRepMaxCalculator.tsx` | Формулы Эпли (Epley: $w \cdot (1 + r/30)$) и Бжицки (Brzycki: $w \cdot \frac{36}{37 - r}$), тренировочные зоны от 95% до 50% (Power, Strength, Hypertrophy, Endurance) и таблица расчетных повторов от 1 до 12. |
 | **Ideal Body Weight (IBW)** | `/tools/ideal-weight-calculator` | `IdealWeightCalculator.tsx` | Клиническое сопоставление 4 формул: Devine (1974), Robinson (1983), Miller (1983), Hamwi (1964) и здоровый диапазон по нормам ВОЗ (BMI 18.5–24.9). |
+| **Body Fat Percentage** | `/tools/body-fat-calculator` | `BodyFatCalculator.tsx` | U.S. Navy circumference formula (Hodgdon & Beckett 1984) + Deurenberg (1991) BMI estimate, ACE categories, Lean Body Mass vs. Fat Mass split. |
+| **Daily Protein Intake** | `/tools/protein-intake-calculator` | `ProteinCalculator.tsx` | ISSN weight-anchored protein targets (`1.6–2.4 g/kg`), age-adjusted anabolic resistance (`40–59`, `60+`), and per-meal MPS distribution (3–6 meals). |
+| **Heart Rate Zones (Zone 2)** | `/tools/heart-rate-zone-calculator` | `HeartRateZoneCalculator.tsx` | Tanaka Max HR (`208 - 0.7 * Age`) and Karvonen Heart Rate Reserve (HRR) 5-zone BPM calculation + Zone 2 aerobic base target. |
+| **Calorie Deficit & Timeline** | `/tools/calorie-deficit-calculator` | `CalorieDeficitCalculator.tsx` | Mifflin-St Jeor TDEE minus pace-based deficit (`0.25–0.75 kg/wk`), estimated goal date, and `1,200 / 1,500 kcal` safe minimum floor guardrails. |
+| **Bench Press 1RM & Standards** | `/tools/bench-press-1rm-calculator` | `BenchPress1RMCalculator.tsx` | Epley, Brzycki, and Lombardi 1RM, sex-adjusted bodyweight strength ratio (`Untrained` to `Elite`), and 4-set plate-rounded warm-up ramp. |
+| **Lean Bulk Calorie Surplus** | `/tools/lean-bulk-calorie-calculator` | `LeanBulkCalculator.tsx` | Experience-calibrated surplus (`Beginner`, `Intermediate`, `Advanced`), `+7%` / `+10%` surplus tiers, monthly gain targets, and macro split. |
 
 ---
 

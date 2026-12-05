@@ -13,9 +13,10 @@ interface FAQ {
 
 interface FAQSectionProps {
   faqs: FAQ[];
+  includeSchema?: boolean;
 }
 
-export default function FAQSection({ faqs }: FAQSectionProps) {
+export default function FAQSection({ faqs, includeSchema = true }: FAQSectionProps) {
   const [openId, setOpenId] = useState<number | null>(faqs[0]?.id || null);
   const [activeCategory, setActiveCategory] = useState<string>("all");
 
@@ -138,10 +139,12 @@ export default function FAQSection({ faqs }: FAQSectionProps) {
           </motion.div>
 
           {/* SEO Structured Data */}
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-          />
+          {includeSchema && (
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+            />
+          )}
         </div>
       </div>
     </section>

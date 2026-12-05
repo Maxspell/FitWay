@@ -1,5 +1,21 @@
 # Knowledge Base Activity Log
 
+## 2026-12-05
+- **Scaled `/tools` Suite to 11 Interactive Calculators & Narrow pSEO Landing Pages (`frontend/src/app/tools/*`, `frontend/src/components/calculators/*`)**:
+  - Designed and implemented 3 new high-demand interactive calculators and 3 narrow, high-intent pSEO landing pages following `seo-adsense-architect` and `senior-ux-ui-designer` specifications (zero-CLS `min-h-[76px]` metric/imperial toggles, `tabular-nums`, WCAG AA `#C25700` active buttons, `pt-12` global `<Breadcrumbs />` clearance, `SoftwareApplication` + `FAQPage` + `BreadcrumbList` JSON-LD `@graph`, and Humanizer-compliant PubMed-cited guides):
+    - **New Core Calculators**:
+      - `/tools/body-fat-calculator` (`BodyFatCalculator.tsx`): Dual-mode U.S. Navy circumference formula (Hodgdon & Beckett 1984) + BMI-based Deurenberg (1991) estimate, 5-segment ACE body fat category spectrum bar, and Lean Body Mass vs. Fat Mass split bar.
+      - `/tools/protein-intake-calculator` (`ProteinCalculator.tsx`): Weight-anchored daily protein targets (`g/kg` & `g/lb`), age-adjusted anabolic resistance (`Under 40`, `40–59`, `60+`), 4 goal modes, and per-meal distribution bars (3–6 meals) scaled to the 40g MPS threshold.
+      - `/tools/heart-rate-zone-calculator` (`HeartRateZoneCalculator.tsx`): Tanaka Max HR + Karvonen Heart Rate Reserve 5-zone BPM breakdown and Zone 2 aerobic base target.
+    - **Narrow pSEO Landing Pages**:
+      - `/tools/calorie-deficit-calculator` (`CalorieDeficitCalculator.tsx`): Goal weight + weekly pace timeline (`0.25 / 0.5 / 0.75 kg/wk`), quick scenario presets, estimated goal date, and `1,200 / 1,500 kcal` safe floor guardrails.
+      - `/tools/bench-press-1rm-calculator` (`BenchPress1RMCalculator.tsx`): Epley/Brzycki/Lombardi 1RM, sex-adjusted bodyweight strength ratio & classification, quick presets (`135x5`, `225x5`, `100kgx3`), and auto-generated 4-set warm-up ramp.
+      - `/tools/lean-bulk-calorie-calculator` (`LeanBulkCalculator.tsx`): Experience-calibrated surplus (`Beginner`, `Intermediate`, `Advanced`), `+7%` / `+10%` surplus tiers, monthly gain targets, and surplus macro split.
+  - **Ecosystem Integration & Verification**:
+    - Added optional `includeSchema?: boolean` prop to `FAQSection.tsx` to prevent duplicate `FAQPage` JSON-LD when pages include `FAQPage` in their `@graph`.
+    - Updated `RelatedCalculators.tsx` (`ALL_CALCULATORS` with rotated 4-card selection across all 11 tools), `FitnessToolsSidebarWidget.tsx` (11 tools + smart category mapping), `tools/page.tsx` (Hub directory & `ItemList` schema), `Navbar.tsx` (2-column `w-[640px]` Tools mega-dropdown), `MobileMenu.tsx`, `sitemap.ts`, `sitemap/page.tsx`, and `public/llms.txt`.
+    - Verified `cd frontend && npm run lint && npm run build` exited with code `0` (`✓ Generating static pages (30/30)`). Related: [[frontend/fitness-calculators-pseo]], [[frontend/seo]], [[roadmap/adsense-approval-plan]].
+
 ## 2026-12-03
 - **Open-Loop Pinterest Pins #15-#17 Scheduled Daily (`Dec 4–6`) with `Tagged topics` (`scripts/pinterest/queue.json`, `.agents/skills/fitway-social-generator/references/existing-pins.md`)**:
   - Designed 4 open-loop teaser pins (`#15–#18`) to improve outbound click conversion from `Pin Clicks` to site visits, generated `2:3` (`848x1264`) dark-mode FitWay infographics for `#15–#17` via `image-generator` (`#18` `calorie_calc_open_loop_pin18` deferred in `queue.json` as `pending` after `gemini-3.1-flash-image` hit `HTTP 503 UNAVAILABLE`).

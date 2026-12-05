@@ -12,6 +12,12 @@ import {
   Scale,
   Heart,
   Zap,
+  Ruler,
+  Beef,
+  HeartPulse,
+  Flame,
+  TrendingUp,
+  LayoutGrid,
 } from "lucide-react";
 
 export interface FitnessToolItem {
@@ -100,6 +106,90 @@ export const TOOLS_DATA: FitnessToolItem[] = [
     glowColor: "shadow-[0_0_25px_rgba(59,130,246,0.12)]",
     btnHoverColor: "hover:bg-blue-500",
   },
+  {
+    slug: "body-fat-calculator",
+    href: "/tools/body-fat-calculator",
+    title: "Body Fat Percentage",
+    shortName: "Body Fat",
+    badge: "Body Comp",
+    description: "Estimate body fat % and lean body mass with the U.S. Navy tape and BMI equations.",
+    formula: "U.S. Navy & Deurenberg",
+    icon: Ruler,
+    accentColor: "text-cyan-400",
+    bgAccent: "bg-cyan-500/10 border-cyan-500/25",
+    glowColor: "shadow-[0_0_25px_rgba(34,211,238,0.12)]",
+    btnHoverColor: "hover:bg-cyan-500",
+  },
+  {
+    slug: "protein-intake-calculator",
+    href: "/tools/protein-intake-calculator",
+    title: "Daily Protein Intake",
+    shortName: "Protein",
+    badge: "Nutrition",
+    description: "Find exact daily protein grams and per-meal targets by goal and age.",
+    formula: "ISSN Sports Nutrition",
+    icon: Beef,
+    accentColor: "text-amber-400",
+    bgAccent: "bg-amber-500/10 border-amber-500/25",
+    glowColor: "shadow-[0_0_25px_rgba(245,158,11,0.12)]",
+    btnHoverColor: "hover:bg-amber-500",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    href: "/tools/heart-rate-zone-calculator",
+    title: "Heart Rate Zones",
+    shortName: "HR Zones",
+    badge: "Cardio",
+    description: "Calculate 5 Karvonen BPM zones and pinpoint your Zone 2 aerobic base.",
+    formula: "Tanaka & Karvonen HRR",
+    icon: HeartPulse,
+    accentColor: "text-pink-400",
+    bgAccent: "bg-pink-500/10 border-pink-500/25",
+    glowColor: "shadow-[0_0_25px_rgba(236,72,153,0.12)]",
+    btnHoverColor: "hover:bg-pink-500",
+  },
+  {
+    slug: "calorie-deficit-calculator",
+    href: "/tools/calorie-deficit-calculator",
+    title: "Calorie Deficit",
+    shortName: "Deficit",
+    badge: "Fat Loss",
+    description: "Plan a sustainable fat loss calorie deficit and projected timeline.",
+    formula: "Mifflin-St Jeor Deficit",
+    icon: Flame,
+    accentColor: "text-orange-400",
+    bgAccent: "bg-orange-500/10 border-orange-500/25",
+    glowColor: "shadow-[0_0_25px_rgba(249,115,22,0.12)]",
+    btnHoverColor: "hover:bg-orange-500",
+  },
+  {
+    slug: "bench-press-1rm-calculator",
+    href: "/tools/bench-press-1rm-calculator",
+    title: "Bench Press 1RM",
+    shortName: "Bench",
+    badge: "Strength",
+    description: "Estimate bench press 1RM, strength standards, and rep-zone weights.",
+    formula: "Epley & Brzycki Bench",
+    icon: Dumbbell,
+    accentColor: "text-red-400",
+    bgAccent: "bg-red-500/10 border-red-500/25",
+    glowColor: "shadow-[0_0_25px_rgba(239,68,68,0.12)]",
+    btnHoverColor: "hover:bg-red-500",
+  },
+  {
+    slug: "lean-bulk-calorie-calculator",
+    href: "/tools/lean-bulk-calorie-calculator",
+    title: "Lean Bulk Calories",
+    shortName: "Bulk",
+    badge: "Muscle Gain",
+    description: "Set a controlled calorie surplus for lean muscle growth with minimal fat.",
+    formula: "Surplus TDEE Model",
+    icon: TrendingUp,
+    accentColor: "text-lime-400",
+    bgAccent: "bg-lime-500/10 border-lime-500/25",
+    glowColor: "shadow-[0_0_25px_rgba(132,204,22,0.12)]",
+    btnHoverColor: "hover:bg-lime-500",
+  },
 ];
 
 export interface FitnessToolsSidebarWidgetProps {
@@ -116,34 +206,55 @@ export default function FitnessToolsSidebarWidget({
   // Determine smart recommendation based on category context
   const recommendedSlug = useMemo(() => {
     const cat = (category || "").toLowerCase();
+    if (cat.includes("bench") || cat.includes("chest")) {
+      return "bench-press-1rm-calculator";
+    }
+    if (cat.includes("bulk") || cat.includes("lean-bulk")) {
+      return "lean-bulk-calorie-calculator";
+    }
     if (
       cat.includes("strength") ||
       cat.includes("muscle") ||
       cat.includes("hypertrophy") ||
       cat.includes("workout") ||
-      cat.includes("chest") ||
       cat.includes("legs") ||
       cat.includes("back") ||
       cat.includes("powerlifting")
     ) {
       return "one-rep-max-calculator";
     }
+    if (cat.includes("protein")) {
+      return "protein-intake-calculator";
+    }
     if (
       cat.includes("nutrition") ||
       cat.includes("diet") ||
       cat.includes("macro") ||
-      cat.includes("protein") ||
       cat.includes("supplement")
     ) {
       return "macro-calculator";
     }
     if (
-      cat.includes("weight") ||
+      cat.includes("hiit") ||
+      cat.includes("cardio") ||
+      cat.includes("running") ||
+      cat.includes("endurance") ||
+      cat.includes("heart")
+    ) {
+      return "heart-rate-zone-calculator";
+    }
+    if (cat.includes("body-fat") || cat.includes("composition")) {
+      return "body-fat-calculator";
+    }
+    if (
+      cat.includes("weight-loss") ||
       cat.includes("fat-loss") ||
       cat.includes("loss") ||
-      cat.includes("calorie") ||
-      cat.includes("burn")
+      cat.includes("deficit")
     ) {
+      return "calorie-deficit-calculator";
+    }
+    if (cat.includes("weight") || cat.includes("calorie") || cat.includes("burn")) {
       return "calorie-calculator";
     }
     if (cat.includes("wellness") || cat.includes("health") || cat.includes("recovery")) {
@@ -194,7 +305,7 @@ export default function FitnessToolsSidebarWidget({
       </div>
 
       {/* Mini Icon Tabs Selector */}
-      <div className="grid grid-cols-5 gap-1 p-1 bg-[#1B2B3B]/80 rounded-2xl border border-white/5 mb-5">
+      <div className="grid grid-cols-4 gap-1 p-1.5 bg-[#1B2B3B]/80 rounded-2xl border border-white/5 mb-5">
         {TOOLS_DATA.map((tool) => {
           const Icon = tool.icon;
           const isActive = tool.slug === activeSlug;
@@ -207,7 +318,7 @@ export default function FitnessToolsSidebarWidget({
               onClick={() => setActiveSlug(tool.slug)}
               title={`${tool.title} ${isRec ? "(Recommended)" : ""}`}
               aria-label={`${tool.title}${isRec ? " (Recommended)" : ""}`}
-              className={`relative flex flex-col items-center justify-center py-2 px-0.5 rounded-xl transition-all duration-200 ${
+              className={`relative flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition-colors duration-200 ${
                 isActive
                   ? `${tool.bgAccent} border text-white shadow-sm`
                   : "text-gray-300 hover:text-white hover:bg-white/5 border border-transparent"
@@ -216,13 +327,24 @@ export default function FitnessToolsSidebarWidget({
               {isRec && (
                 <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-[#FF8C00] ring-2 ring-[#243447]" />
               )}
-              <Icon className={`w-4 h-4 ${isActive ? tool.accentColor : ""}`} />
+              <Icon className={`w-3.5 h-3.5 ${isActive ? tool.accentColor : ""}`} />
               <span className="text-[10px] font-medium mt-1 whitespace-nowrap leading-tight">
                 {tool.shortName}
               </span>
             </button>
           );
         })}
+        <Link
+          href="/tools"
+          title="View All 11 Tools"
+          aria-label="View All 11 Tools"
+          className="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl text-[#FF8C00] hover:bg-white/5 border border-transparent transition-colors"
+        >
+          <LayoutGrid className="w-3.5 h-3.5" />
+          <span className="text-[10px] font-semibold mt-1 whitespace-nowrap leading-tight">
+            All (11)
+          </span>
+        </Link>
       </div>
 
       {/* Active Tool Interactive Preview Card */}
@@ -271,8 +393,8 @@ export default function FitnessToolsSidebarWidget({
       </div>
 
       {/* Footer cross-link to Central Hub */}
-      <div className="mt-4 pt-3 border-t border-white/5 flex items-center justify-between text-xs text-gray-400">
-        <span>5 Free Interactive Tools</span>
+      <div className="mt-4 pt-3 border-t border-white/5 flex items-center justify-between text-xs text-gray-300">
+        <span>11 Free Interactive Tools</span>
         <Link
           href="/tools"
           className="text-[#FF8C00] hover:text-[#FFA500] font-semibold inline-flex items-center gap-1 transition-colors"

@@ -1,5 +1,17 @@
 import Link from "next/link";
-import { Scale, Apple, PieChart, Dumbbell, Heart, ArrowRight } from "lucide-react";
+import {
+  Scale,
+  Apple,
+  PieChart,
+  Dumbbell,
+  Heart,
+  ArrowRight,
+  Ruler,
+  Beef,
+  HeartPulse,
+  Flame,
+  TrendingUp,
+} from "lucide-react";
 
 export interface CalculatorItem {
   slug: string;
@@ -57,6 +69,60 @@ export const ALL_CALCULATORS: CalculatorItem[] = [
     icon: Heart,
     color: "text-purple-400 bg-purple-500/10 border-purple-500/20",
   },
+  {
+    slug: "body-fat-calculator",
+    href: "/tools/body-fat-calculator",
+    title: "Body Fat Percentage",
+    badge: "Body Composition",
+    description: "Estimate body fat %, lean body mass, and ACE category with the U.S. Navy and BMI formulas.",
+    icon: Ruler,
+    color: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20",
+  },
+  {
+    slug: "protein-intake-calculator",
+    href: "/tools/protein-intake-calculator",
+    title: "Daily Protein Intake",
+    badge: "Nutrition",
+    description: "Calculate daily protein in grams and per-meal targets using ISSN sports nutrition research.",
+    icon: Beef,
+    color: "text-amber-400 bg-amber-500/10 border-amber-500/20",
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    href: "/tools/heart-rate-zone-calculator",
+    title: "Heart Rate Zones",
+    badge: "Cardio",
+    description: "Find your 5 Karvonen BPM training zones and Zone 2 aerobic base using Tanaka Max HR.",
+    icon: HeartPulse,
+    color: "text-pink-400 bg-pink-500/10 border-pink-500/20",
+  },
+  {
+    slug: "calorie-deficit-calculator",
+    href: "/tools/calorie-deficit-calculator",
+    title: "Calorie Deficit",
+    badge: "Fat Loss",
+    description: "Plan a sustainable fat loss calorie deficit and projected timeline without muscle loss.",
+    icon: Flame,
+    color: "text-orange-400 bg-orange-500/10 border-orange-500/20",
+  },
+  {
+    slug: "bench-press-1rm-calculator",
+    href: "/tools/bench-press-1rm-calculator",
+    title: "Bench Press 1RM",
+    badge: "Strength",
+    description: "Estimate your bench press one-rep max, strength standards, and rep-zone loading.",
+    icon: Dumbbell,
+    color: "text-red-400 bg-red-500/10 border-red-500/20",
+  },
+  {
+    slug: "lean-bulk-calorie-calculator",
+    href: "/tools/lean-bulk-calorie-calculator",
+    title: "Lean Bulk Calories",
+    badge: "Muscle Gain",
+    description: "Dial in a controlled lean-bulking calorie surplus to build muscle with minimal fat gain.",
+    icon: TrendingUp,
+    color: "text-lime-400 bg-lime-500/10 border-lime-500/20",
+  },
 ];
 
 interface RelatedCalculatorsProps {
@@ -70,9 +136,15 @@ export default function RelatedCalculators({
   title = "Explore Other Free Fitness Calculators",
   subtitle = "Precision science-backed calculation tools designed to accelerate your training and nutrition.",
 }: RelatedCalculatorsProps) {
-  const filtered = currentSlug
-    ? ALL_CALCULATORS.filter((c) => c.slug !== currentSlug)
-    : ALL_CALCULATORS;
+  const filtered = (() => {
+    if (!currentSlug) return ALL_CALCULATORS;
+    const currentIndex = ALL_CALCULATORS.findIndex((c) => c.slug === currentSlug);
+    if (currentIndex === -1) return ALL_CALCULATORS;
+    return [
+      ...ALL_CALCULATORS.slice(currentIndex + 1),
+      ...ALL_CALCULATORS.slice(0, currentIndex),
+    ];
+  })();
 
   return (
     <section className="mt-16 pt-16 border-t border-white/5">

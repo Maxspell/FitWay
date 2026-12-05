@@ -16,6 +16,12 @@
 - [Macro Splitter Calculator](https://fitway.best/tools/macro-calculator): Protein, fat, and carbohydrate daily split by grams and meal distribution.
 - [One-Rep Max (1RM) Calculator](https://fitway.best/tools/one-rep-max-calculator): 1-repetition maximum estimation with Epley and Brzycki formulas.
 - [Ideal Body Weight Calculator](https://fitway.best/tools/ideal-weight-calculator): Clinical healthy weight determination using Devine, Robinson, and Miller equations.
+- [Body Fat Percentage Calculator](https://fitway.best/tools/body-fat-calculator): U.S. Navy circumference and Deurenberg BMI body fat estimation with ACE categories and lean body mass split.
+- [Daily Protein Intake Calculator](https://fitway.best/tools/protein-intake-calculator): ISSN-backed daily protein targets in g/day, g/kg, g/lb, and per-meal leucine distribution.
+- [Heart Rate Zone Calculator](https://fitway.best/tools/heart-rate-zone-calculator): Karvonen Heart Rate Reserve 5-zone BPM calculator and Zone 2 aerobic base guide using Tanaka Max HR.
+- [Calorie Deficit Calculator](https://fitway.best/tools/calorie-deficit-calculator): Sustainable fat loss calorie deficit and projected weight loss timeline calculator.
+- [Bench Press 1RM Calculator](https://fitway.best/tools/bench-press-1rm-calculator): Bench press one-rep max estimator, strength standards, and working rep-zone loading.
+- [Lean Bulk Calorie Calculator](https://fitway.best/tools/lean-bulk-calorie-calculator): Controlled calorie surplus calculator for lean muscle hypertrophy with minimal fat gain.
 
 ## Company & Contact
 

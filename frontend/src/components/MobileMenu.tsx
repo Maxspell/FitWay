@@ -21,7 +21,12 @@ import {
   Instagram,
   Twitter,
   ShieldCheck,
-  Award
+  Award,
+  Ruler,
+  Beef,
+  HeartPulse,
+  Flame,
+  TrendingUp,
 } from "lucide-react";
 import PinterestIcon from "@/components/common/PinterestIcon";
 
@@ -50,6 +55,12 @@ const toolSubItems = [
   { href: "/tools/macro-calculator", label: "Macro Splitter (P/F/C)", icon: PieChart, badge: "Nutrition" },
   { href: "/tools/one-rep-max-calculator", label: "One-Rep Max (1RM)", icon: Dumbbell, badge: "Strength" },
   { href: "/tools/ideal-weight-calculator", label: "Ideal Body Weight", icon: Heart, badge: "Baseline" },
+  { href: "/tools/body-fat-calculator", label: "Body Fat Percentage", icon: Ruler, badge: "Body Comp" },
+  { href: "/tools/protein-intake-calculator", label: "Daily Protein Intake", icon: Beef, badge: "Nutrition" },
+  { href: "/tools/heart-rate-zone-calculator", label: "Heart Rate Zones", icon: HeartPulse, badge: "Cardio" },
+  { href: "/tools/calorie-deficit-calculator", label: "Calorie Deficit", icon: Flame, badge: "Fat Loss" },
+  { href: "/tools/bench-press-1rm-calculator", label: "Bench Press 1RM", icon: Dumbbell, badge: "Strength" },
+  { href: "/tools/lean-bulk-calorie-calculator", label: "Lean Bulk Calories", icon: TrendingUp, badge: "Muscle Gain" },
 ];
 
 const authorSubItems = [

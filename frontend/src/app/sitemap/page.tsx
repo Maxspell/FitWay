@@ -151,6 +151,42 @@ const calculatorPages: StaticPageLink[] = [
     description: "Calculate clinical healthy weight with Devine, Robinson, Miller, and WHO healthy BMI ranges.",
     badge: "Baseline",
   },
+  {
+    title: "Body Fat Percentage Calculator",
+    href: "/tools/body-fat-calculator",
+    description: "Estimate body fat %, lean body mass, and ACE category using the U.S. Navy tape and BMI formulas.",
+    badge: "Body Comp",
+  },
+  {
+    title: "Daily Protein Intake Calculator",
+    href: "/tools/protein-intake-calculator",
+    description: "Find exact daily protein grams and per-meal targets using ISSN sports nutrition research.",
+    badge: "Nutrition",
+  },
+  {
+    title: "Heart Rate Zone Calculator",
+    href: "/tools/heart-rate-zone-calculator",
+    description: "Calculate 5 Karvonen BPM training zones and Zone 2 aerobic range using Tanaka Max HR.",
+    badge: "Cardio",
+  },
+  {
+    title: "Calorie Deficit Calculator",
+    href: "/tools/calorie-deficit-calculator",
+    description: "Plan a sustainable fat loss calorie deficit and projected timeline without muscle loss.",
+    badge: "Fat Loss",
+  },
+  {
+    title: "Bench Press 1RM Calculator",
+    href: "/tools/bench-press-1rm-calculator",
+    description: "Estimate bench press one-rep max, strength standards, and rep-zone loading percentages.",
+    badge: "Strength",
+  },
+  {
+    title: "Lean Bulk Calorie Calculator",
+    href: "/tools/lean-bulk-calorie-calculator",
+    description: "Set a controlled lean-bulking calorie surplus to build muscle with minimal fat gain.",
+    badge: "Muscle Gain",
+  },
 ];
 
 export default async function SitemapPage() {

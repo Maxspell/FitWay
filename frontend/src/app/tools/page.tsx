@@ -170,12 +170,12 @@ export default function Tools() {
               </p>
             </div>
 
-            {/* Hub Directory Grid of All 5 Standalone Calculators */}
+            {/* Hub Directory Grid of All 11 Standalone Calculators */}
             <div className="mb-16">
               <div className="flex items-center justify-between mb-6">
                 <div>
-                  <h2 className="text-2xl font-bold text-white">All Fitness Calculators</h2>
-                  <p className="text-xs text-gray-400">Choose a specialized tool for detailed guides and charts</p>
+                  <h2 className="text-2xl font-bold text-white">All 11 Fitness Calculators</h2>
+                  <p className="text-xs text-gray-300">Choose a specialized tool for detailed guides, formulas, and charts</p>
                 </div>
               </div>
 
