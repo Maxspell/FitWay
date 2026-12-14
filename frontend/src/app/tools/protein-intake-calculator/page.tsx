@@ -319,7 +319,11 @@ export default function ProteinIntakeCalculatorPage() {
                     <Link href="/tools/body-fat-calculator" className="text-[#FF8C00] underline">
                       Body Fat Calculator
                     </Link>{" "}
-                    and read{" "}
+                    or{" "}
+                    <Link href="/tools/ideal-weight-calculator" className="text-[#FF8C00] underline">
+                      Ideal Body Weight Calculator
+                    </Link>
+                    , and read{" "}
                     <Link href="/blog/how-much-protein-build-muscle" className="text-[#FF8C00] underline">
                       how much protein you need to build muscle
                     </Link>

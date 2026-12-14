@@ -343,6 +343,13 @@ export default function CalorieDeficitCalculatorPage() {
                       <Link href="/tools/body-fat-calculator" className="text-[#FF8C00] underline">
                         Body Fat Calculator
                       </Link>
+                      , set a realistic target with the{" "}
+                      <Link
+                        href="/tools/ideal-weight-calculator"
+                        className="text-[#FF8C00] underline"
+                      >
+                        Ideal Body Weight Calculator
+                      </Link>
                       , or review our full{" "}
                       <Link
                         href="/blog/calorie-deficit-how-to-calculate"

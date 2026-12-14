@@ -330,6 +330,20 @@ export default function LeanBulkCalorieCalculatorPage() {
                         className="text-[#FF8C00] underline"
                       >
                         Hypertrophy Training Guide
+                      </Link>{" "}
+                      or{" "}
+                      <Link
+                        href="/blog/upper-lower-split-routine-hypertrophy-guide"
+                        className="text-[#FF8C00] underline"
+                      >
+                        Upper/Lower Split Routine
+                      </Link>
+                      , and anchor long-term weight goals with the{" "}
+                      <Link
+                        href="/tools/ideal-weight-calculator"
+                        className="text-[#FF8C00] underline"
+                      >
+                        Ideal Body Weight Calculator
                       </Link>
                       .
                     </span>

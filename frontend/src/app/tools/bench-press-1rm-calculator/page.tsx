@@ -280,6 +280,13 @@ export default function BenchPress1RMCalculatorPage() {
                       >
                         progressive overload principles
                       </Link>{" "}
+                      inside our{" "}
+                      <Link
+                        href="/blog/upper-lower-split-routine-hypertrophy-guide"
+                        className="text-[#FF8C00] underline"
+                      >
+                        Upper/Lower Split Routine
+                      </Link>{" "}
                       and train with our{" "}
                       <Link
                         href="/workouts/full-body-strength-workout-compound-barbell-dumbbell"

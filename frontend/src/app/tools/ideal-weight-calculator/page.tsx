@@ -137,7 +137,7 @@ export default function IdealWeightCalculatorPage() {
               Ideal Body Weight <span className="gradient-text">(IBW) Calculator</span>
             </h1>
             <p className="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
-              Find your healthy weight target using four validated clinical formulas (Devine, Robinson, Miller, and Hamwi) and explore our comprehensive height-to-weight reference chart.
+              Calculate your ideal body weight using four clinical formulas (Devine, Robinson, Miller, and Hamwi) alongside our height-to-weight chart and WHO healthy BMI range.
             </p>
           </div>
 
@@ -327,13 +327,13 @@ export default function IdealWeightCalculatorPage() {
                 <div className="p-4 rounded-xl bg-white/5 border border-white/5 space-y-2">
                   <h3 className="font-bold text-white text-sm">Calculate Your Deficit or Surplus</h3>
                   <p className="text-xs text-gray-300">
-                    Use our <Link href="/tools/calorie-calculator" className="text-[#FF8C00] underline">Daily Calorie Calculator</Link> and read our <Link href="/blog/calorie-deficit-how-to-calculate" className="text-[#FF8C00] underline">calorie deficit guide</Link> to set a sustainable daily intake.
+                    Use our <Link href="/tools/calorie-deficit-calculator" className="text-[#FF8C00] underline">Calorie Deficit Calculator</Link> or <Link href="/tools/calorie-calculator" className="text-[#FF8C00] underline">Daily Calorie Calculator</Link>, and read our <Link href="/blog/calorie-deficit-how-to-calculate" className="text-[#FF8C00] underline">calorie deficit guide</Link> to set a sustainable daily intake.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-white/5 border border-white/5 space-y-2">
                   <h3 className="font-bold text-white text-sm">Target Macros &amp; Belly Fat Loss</h3>
                   <p className="text-xs text-gray-300">
-                    Protect lean tissue on our <Link href="/tools/macro-calculator" className="text-[#FF8C00] underline">Macro Splitter</Link> or learn <Link href="/blog/lose-belly-fat-what-actually-works" className="text-[#FF8C00] underline">how to lose belly fat safely</Link>.
+                    Protect lean tissue with our <Link href="/tools/protein-intake-calculator" className="text-[#FF8C00] underline">Protein Intake Calculator</Link> and <Link href="/tools/macro-calculator" className="text-[#FF8C00] underline">Macro Splitter</Link>, or learn <Link href="/blog/lose-belly-fat-what-actually-works" className="text-[#FF8C00] underline">how to lose belly fat safely</Link>.
                   </p>
                 </div>
               </div>
