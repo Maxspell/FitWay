@@ -354,13 +354,13 @@ export default function OneRepMaxCalculatorPage() {
                 <div className="p-4 rounded-xl bg-white/5 border border-white/5 space-y-2">
                   <h3 className="font-bold text-white text-sm">Follow a Strength Routine</h3>
                   <p className="text-xs text-gray-300">
-                    Try our <Link href="/workouts/advanced-powerlifting-workout-maximum-strength-gym" className="text-[#FF8C00] underline">advanced powerlifting workout</Link> or read our guide to the <Link href="/blog/best-compound-exercises-muscle-growth" className="text-[#FF8C00] underline">best compound exercises</Link>.
+                    Try our <Link href="/workouts/advanced-powerlifting-workout-maximum-strength-gym" className="text-[#FF8C00] underline">advanced powerlifting workout</Link>, read our guide to the <Link href="/blog/best-compound-exercises-muscle-growth" className="text-[#FF8C00] underline">best compound exercises</Link>, or target pulling strength with the <Link href="/blog/best-exercises-build-stronger-back" className="text-[#FF8C00] underline">best exercises to build a stronger back</Link>.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl bg-white/5 border border-white/5 space-y-2">
                   <h3 className="font-bold text-white text-sm">Fuel Your Recovery</h3>
                   <p className="text-xs text-gray-300">
-                    Heavy lifting demands adequate nutrition. Calculate your daily protein and energy needs with our <Link href="/tools/macro-calculator" className="text-[#FF8C00] underline">Macro Splitter</Link>.
+                    Heavy lifting demands adequate nutrition. Calculate your daily protein and energy needs with our <Link href="/tools/macro-calculator" className="text-[#FF8C00] underline">Macro Splitter</Link>, and review <Link href="/blog/creatine-benefits-dosage-who-should-take" className="text-[#FF8C00] underline">creatine benefits and dosage</Link> for strength output.
                   </p>
                 </div>
               </div>

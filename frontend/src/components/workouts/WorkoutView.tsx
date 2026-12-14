@@ -166,7 +166,15 @@ export default function WorkoutView({
             </div>
           </div>
           <p>
-            Each workout is categorized by difficulty, duration, and required equipment, allowing you to seamlessly integrate these professional routines into your daily schedule. Explore the library, choose the path that aligns with your current ambition, and start transforming your physique today.
+            Each workout is categorized by difficulty, duration, and required equipment, allowing you to seamlessly integrate these professional routines into your daily schedule. If you are just starting out without gym gear, begin with our{" "}
+            <Link href="/blog/best-full-body-workout-beginners-home" className="text-[#FF8C00] underline">
+              beginner full body workout at home
+            </Link>
+            , or pair your pulling sessions with the{" "}
+            <Link href="/blog/best-exercises-build-stronger-back" className="text-[#FF8C00] underline">
+              best exercises to build a stronger back
+            </Link>
+            .
           </p>
         </div>
       </div>

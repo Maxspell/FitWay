@@ -326,6 +326,10 @@ export default function ProteinIntakeCalculatorPage() {
                     , and read{" "}
                     <Link href="/blog/how-much-protein-build-muscle" className="text-[#FF8C00] underline">
                       how much protein you need to build muscle
+                    </Link>{" "}
+                    plus our{" "}
+                    <Link href="/blog/creatine-benefits-dosage-who-should-take" className="text-[#FF8C00] underline">
+                      creatine benefits and 3–5g dosage guide
                     </Link>
                     .
                   </p>
