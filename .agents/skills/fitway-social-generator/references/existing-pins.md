@@ -1,7 +1,7 @@
 # Existing Pins Registry (`https://www.pinterest.com/fitway_best/`)
 
 Реестр опубликованных пинов на официальном Pinterest-профиле FitWay.
-Последняя сверка: 2026-12-03. Всего опубликовано пинов: **14** (на **5** досках).
+Последняя сверка: 2026-12-14. Всего опубликовано / запланировано пинов: **24** (на **5** досках).
 
 ---
 
@@ -40,3 +40,10 @@
 | 15 | **Romanian Deadlift vs Conventional: Which Builds More Muscle?** *(scheduled Dec 4)* | `Muscle Building & Hypertrophy` | `/blog/romanian-deadlift-vs-conventional-deadlift` | `rdl_vs_conventional_pin15` | Open-Loop EMG Teaser (Strength vs `+14%` Hamstring Stretch, Full Split & 1RM % on Site) (`scheduled-pin/4089661579808052736`) |
 | 16 | **Creatine Monohydrate vs HCL: Are You Overpaying 4x? (Study)** *(scheduled Dec 5)* | `Nutrition & Macro Tracking` | `/blog/creatine-monohydrate-vs-creatine-hcl` | `creatine_mono_vs_hcl_pin16` | Open-Loop Cost & Purity Teaser (`87.9%` vs `77%`, Stomach-Safe Fix on Site) (`scheduled-pin/4089666691221876352`) |
 | 17 | **4-Day Upper Lower Split vs 6-Day PPL: Why 4 Days Beats 6 Days** *(scheduled Dec 6)* | `Muscle Building & Hypertrophy` | `/blog/upper-lower-split-routine-hypertrophy-guide` | `upper_lower_split_pin17` | Open-Loop Split Teaser (4-Day vs 6-Day Recovery, Full A/B Tables on Site) (`scheduled-pin/4089672668072372992`) |
+| 18 | **Free Calorie & TDEE Calculator: Avoid the 290-Kcal Trap** *(scheduled Dec 7)* | `Fitness Calculators & Tools` | `/tools/calorie-calculator` | `calorie_calc_open_loop_pin18` | Open-Loop Interactive Tool Promo (The 290-Kcal Formula Trap -> Calculate Free) |
+| 19 | **Body Fat Percentage Calculator: Why BMI Gets Lifters Wrong** *(scheduled Dec 15)* | `Fitness Calculators & Tools` | `/tools/body-fat-calculator` | `body_fat_calc_pin19` | Open-Loop Measurement Teaser (BMI vs U.S. Navy Tape Accuracy -> Calculate Lean Mass Free) |
+| 20 | **Daily Protein Intake Calculator: Are You Eating Too Little After 40?** *(scheduled Dec 16)* | `Nutrition & Macro Tracking` | `/tools/protein-intake-calculator` | `protein_calc_pin20` | Open-Loop Age & Goal Teaser (0.8 g/kg Myth vs 1.6-2.4 g/kg + Over-40 Boost -> Free Calculator) |
+| 21 | **Calorie Deficit Calculator: Find Your Exact Fat Loss Date** *(scheduled Dec 17)* | `Calorie Deficit & Fat Loss` | `/tools/calorie-deficit-calculator` | `calorie_deficit_calc_pin21` | Open-Loop Timeline Teaser (Random Crash Cut vs 300-550 kcal Deficit + Goal Date on Site) |
+| 22 | **Lean Bulk Calorie Calculator: Stop Gaining Fat on Your Bulk** *(scheduled Dec 18)* | `Muscle Building & Hypertrophy` | `/tools/lean-bulk-calorie-calculator` | `lean_bulk_calc_pin22` | Open-Loop Surplus Teaser (+500 kcal Fat Gain vs 7-10% Clean Surplus -> Calculate Free) |
+| 23 | **Heart Rate Zone Calculator: Why 220 Minus Age Misses Zone 2** *(scheduled Dec 19)* | `Fitness Calculators & Tools` | `/tools/heart-rate-zone-calculator` | `hr_zone_calc_pin23` | Open-Loop Cardio Teaser (220-Age Flaw vs Karvonen Zone 2 BPM -> Calculate Free) |
+| 24 | **Bench Press 1RM Calculator: How Strong Is Your Lift by Bodyweight?** *(scheduled Dec 20)* | `Muscle Building & Hypertrophy` | `/tools/bench-press-1rm-calculator` | `bench_press_1rm_pin24` | Open-Loop Strength Standard Teaser (3-6 Rep Test -> 1RM + Bodyweight Tier + Warm-Up Ramp) (`scheduled-pin/4121607185544713344`) |

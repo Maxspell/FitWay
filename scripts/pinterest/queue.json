@@ -245,7 +245,7 @@
     },
     {
       "id": "calorie_calc_open_loop_pin18",
-      "status": "pending",
+      "status": "scheduled",
       "board": "Fitness Calculators & Tools",
       "board_id": "241224192480482465",
       "title": "Free Calorie & TDEE Calculator: Avoid the 290-Kcal Trap",
@@ -262,6 +262,128 @@
         "Diet"
       ],
       "scheduled_for": "2026-12-07T15:00:00Z"
+    },
+    {
+      "id": "body_fat_calc_pin19",
+      "status": "scheduled",
+      "board": "Fitness Calculators & Tools",
+      "board_id": "241224192480482465",
+      "title": "Body Fat Percentage Calculator: Why BMI Gets Lifters Wrong",
+      "description": "Body fat percentage calculator using the U.S. Navy tape method. Standard BMI formulas often mislabel muscular lifters as overweight because muscle is denser than fat, while the Navy equation tracks waist, neck, and hip measurements within 3 to 4% of DEXA scans. Enter your measurements to see your exact fat mass, lean body mass, and ACE category in seconds at fitway.best. #bodyfat #bodycomposition #fitnesstools",
+      "alt_text": "Dark-mode FitWay infographic comparing BMI versus U.S. Navy body fat percentage measurements with link to free calculator",
+      "link": "https://fitway.best/tools/body-fat-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=body_fat_calc_pin19",
+      "image": "body-fat-calc-pin19.jpg",
+      "visual_angle": "Open-Loop Measurement Teaser (BMI vs U.S. Navy Tape Accuracy -> Calculate Lean Mass Free)",
+      "tagged_topics": [
+        "Body Composition",
+        "Fitness Goals",
+        "Weight Loss Tips",
+        "Fitness Tips",
+        "Nutrition"
+      ],
+      "scheduled_for": "2026-12-15T15:00:00Z"
+    },
+    {
+      "id": "protein_calc_pin20",
+      "status": "scheduled",
+      "board": "Nutrition & Macro Tracking",
+      "board_id": "241224192480482480",
+      "title": "Daily Protein Intake Calculator: Are You Eating Too Little After 40?",
+      "description": "Daily protein intake calculator built on ISSN sports nutrition guidelines. Most adults stop at 0.8 g/kg, yet lifting requires 1.6 to 2.2 g/kg, fat loss takes 2.0 to 2.4 g/kg, and adults over 40 need 10 to 15% more per meal to trigger muscle protein synthesis. Get your daily grams and exact per-meal target based on your age and goal at fitway.best. #proteinintake #macros #musclebuilding",
+      "alt_text": "Dark-mode FitWay protein intake chart showing daily targets for muscle gain, fat loss, and adults over 40",
+      "link": "https://fitway.best/tools/protein-intake-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=protein_calc_pin20",
+      "image": "protein-calc-pin20.jpg",
+      "visual_angle": "Open-Loop Age & Goal Teaser (0.8 g/kg Myth vs 1.6-2.4 g/kg + Over-40 Boost -> Free Calculator)",
+      "tagged_topics": [
+        "Nutrition",
+        "Fitness Diet",
+        "Muscle Building",
+        "Fitness Tips",
+        "Strength Training"
+      ],
+      "scheduled_for": "2026-12-16T15:00:00Z"
+    },
+    {
+      "id": "calorie_deficit_calc_pin21",
+      "status": "scheduled",
+      "board": "Calorie Deficit & Fat Loss",
+      "board_id": "241224192480482477",
+      "title": "Calorie Deficit Calculator: Find Your Exact Fat Loss Date",
+      "description": "Calorie deficit calculator with built-in Mifflin-St Jeor TDEE and goal date projection. Guessing a random 1,200-calorie cut often triggers fatigue and muscle loss, while a 300 to 550 kcal deficit keeps training energy steady and protects lean mass. Pick your weekly pace to see your daily calorie target, safety floor, and estimated goal date at fitway.best. #caloriedeficit #fatloss #weightlosstips",
+      "alt_text": "Dark-mode FitWay calorie deficit timeline preview showing a 300 to 550 kcal daily cut and safe minimum floor",
+      "link": "https://fitway.best/tools/calorie-deficit-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=calorie_deficit_calc_pin21",
+      "image": "calorie-deficit-calc-pin21.jpg",
+      "visual_angle": "Open-Loop Timeline Teaser (Random Crash Cut vs 300-550 kcal Deficit + Goal Date on Site)",
+      "tagged_topics": [
+        "Weight Loss Tips",
+        "Calorie Counting",
+        "Diet",
+        "Nutrition",
+        "Fitness Goals"
+      ],
+      "scheduled_for": "2026-12-17T15:00:00Z"
+    },
+    {
+      "id": "lean_bulk_calc_pin22",
+      "status": "scheduled",
+      "board": "Muscle Building & Hypertrophy",
+      "board_id": "241224192480482471",
+      "title": "Lean Bulk Calorie Calculator: Stop Gaining Fat on Your Bulk",
+      "description": "Lean bulk calorie calculator for clean muscle gain without unwanted fat. Eating 500+ extra calories daily rarely speeds up muscle growth; most lifters max out hypertrophy with a 7 to 10% surplus (150 to 300 kcal above TDEE). Enter your lifting experience to see your exact daily surplus, monthly weight gain pace, and protein target at fitway.best. #leanbulk #musclebuilding #hypertrophy",
+      "alt_text": "Dark-mode FitWay comparison card contrasting a 500 kcal dirty bulk against a 7 to 10 percent lean bulk surplus",
+      "link": "https://fitway.best/tools/lean-bulk-calorie-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=lean_bulk_calc_pin22",
+      "image": "lean-bulk-calc-pin22.jpg",
+      "visual_angle": "Open-Loop Surplus Teaser (+500 kcal Fat Gain vs 7-10% Clean Surplus -> Calculate Free)",
+      "tagged_topics": [
+        "Muscle Building",
+        "Strength Training",
+        "Nutrition",
+        "Fitness Goals",
+        "Fitness Diet"
+      ],
+      "scheduled_for": "2026-12-18T15:00:00Z"
+    },
+    {
+      "id": "hr_zone_calc_pin23",
+      "status": "scheduled",
+      "board": "Fitness Calculators & Tools",
+      "board_id": "241224192480482465",
+      "title": "Heart Rate Zone Calculator: Why 220 Minus Age Misses Zone 2",
+      "description": "Heart rate zone calculator using the Karvonen Heart Rate Reserve and Tanaka Max HR formulas. The old 220 minus age rule ignores your resting heart rate, which can push your Zone 2 cardio too easy or too hard to build mitochondrial endurance. Enter your age and morning resting pulse to get all 5 personalized BPM training zones at fitway.best. #zone2cardio #heartratezones #runningtips",
+      "alt_text": "Dark-mode FitWay heart rate zone graphic comparing 220 minus age against Karvonen Zone 2 BPM targets",
+      "link": "https://fitway.best/tools/heart-rate-zone-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=hr_zone_calc_pin23",
+      "image": "hr-zone-calc-pin23.jpg",
+      "visual_angle": "Open-Loop Cardio Teaser (220-Age Flaw vs Karvonen Zone 2 BPM -> Calculate Free)",
+      "tagged_topics": [
+        "Fitness Tips",
+        "Fitness Goals",
+        "Cardio Workout",
+        "Exercise Plan",
+        "Running"
+      ],
+      "scheduled_for": "2026-12-19T15:00:00Z"
+    },
+    {
+      "id": "bench_press_1rm_pin24",
+      "status": "scheduled",
+      "board": "Muscle Building & Hypertrophy",
+      "board_id": "241224192480482471",
+      "title": "Bench Press 1RM Calculator: How Strong Is Your Lift by Bodyweight?",
+      "description": "Bench press 1RM calculator using Epley, Brzycki, and Lombardi strength formulas. Testing a true single-rep max every week wears down your shoulders, whereas one clean set of 3 to 6 reps predicts your max with minimal error. Enter your weight, reps, and bodyweight to check your relative strength tier and get a 4-set warm-up ramp at fitway.best. #benchpress #strengthtraining #powerlifting",
+      "alt_text": "Dark-mode FitWay bench press 1RM card showing bodyweight strength tiers and a 4-set warm-up ramp",
+      "link": "https://fitway.best/tools/bench-press-1rm-calculator?utm_source=pinterest&utm_medium=social&utm_campaign=bench_press_1rm_pin24",
+      "image": "bench-press-1rm-pin24.jpg",
+      "visual_angle": "Open-Loop Strength Standard Teaser (3-6 Rep Test -> 1RM + Bodyweight Tier + Warm-Up Ramp)",
+      "tagged_topics": [
+        "Strength Training",
+        "Muscle Building",
+        "Upper Body Workout",
+        "Fitness Goals",
+        "Exercise Plan"
+      ],
+      "scheduled_for": "2026-12-20T15:00:00Z",
+      "scheduled_pin_id": "4121607185544713344",
+      "scheduled_pin_url": "https://www.pinterest.com/fitway_best/scheduled-pin/4121607185544713344/"
     }
   ]
 }
