@@ -60,6 +60,7 @@
 - [[frontend/ai-agents-skills-architecture]] — Архитектура AI-агентов (`seo-adsense-architect`) и контентных навыков FitWay, E-E-A-T рецензенты (`reviewedBy`), анти-AI фильтры (запрет em dash) и Hub & Spoke перелинковка.
 
 ## 🚀 Deployment
+- [[deploy/nginx]] — Production Nginx reverse proxy for Next.js and Strapi, SSL termination, `100M` upload limits, and HTTP/2 configuration.
 - [[deploy/cicd-vps-pipeline]] — Автоматизированный CI/CD пайплайн на Ubuntu VPS (GitHub Actions, SSH, selective build Strapi/Next.js, PM2).
 - [[deploy/nextjs-build-failure]] — Handling missing .next manifests and 502 errors.
 
