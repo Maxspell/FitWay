@@ -1,7 +1,7 @@
 # Existing Posts Registry (FitWay Blog)
 
 Реестр опубликованных статей. Используется для проверки уникальности ПЕРЕД генерацией.
-Всего статей: 40. Последнее обновление: 2026-12-17.
+Всего статей: 42. Последнее обновление: 2026-12-28.
 
 ## Правила использования
 
@@ -55,6 +55,8 @@
 | 38 | `creatine-monohydrate-vs-creatine-hcl` | https://fitway.best/blog/creatine-monohydrate-vs-creatine-hcl |
 | 39 | `stretching-for-beginners-static-vs-dynamic` | https://fitway.best/blog/stretching-for-beginners-static-vs-dynamic |
 | 40 | `whey-vs-casein-protein-muscle-growth` | https://fitway.best/blog/whey-vs-casein-protein-muscle-growth |
+| 41 | `calculate-ideal-body-weight-ibw-formulas` | https://fitway.best/blog/calculate-ideal-body-weight-ibw-formulas |
+| 42 | `kettlebell-vs-dumbbell-strength-fat-loss` | https://fitway.best/blog/kettlebell-vs-dumbbell-strength-fat-loss |
 
 ## Покрытые темы (для быстрой сверки)
 

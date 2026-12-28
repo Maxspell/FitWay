@@ -6,24 +6,24 @@ import RelatedCalculators from "@/components/calculators/RelatedCalculators";
 import FAQSection from "@/components/sections/faq/FAQSection";
 
 export const metadata: Metadata = {
-  title: "Daily Protein Intake Calculator for Muscle & Fat Loss",
+  title: "Protein Intake Calculator: Exact Grams Per Day & Meal",
   description:
-    "Find your exact daily protein intake in grams based on body weight, training goal, age, and meal frequency using ISSN sports nutrition research.",
+    "Calculate your exact daily protein intake in grams per day, g/kg, and per meal. Built on ISSN research for fat loss, muscle gain, and age 40+.",
   alternates: {
     canonical: "/tools/protein-intake-calculator",
   },
   openGraph: {
-    title: "Daily Protein Intake Calculator for Muscle & Fat Loss | FitWay",
+    title: "Protein Intake Calculator: Exact Grams Per Day & Meal | FitWay",
     description:
-      "Calculate your optimal daily protein target in g/day, g/kg, and grams per meal based on ISSN sports nutrition guidelines.",
+      "Calculate your exact daily protein intake in grams per day, g/kg, and per meal using ISSN sports nutrition research.",
     url: "/tools/protein-intake-calculator",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Daily Protein Intake Calculator for Muscle & Fat Loss | FitWay",
+    title: "Protein Intake Calculator: Exact Grams Per Day & Meal | FitWay",
     description:
-      "Calculate your exact daily protein intake and per-meal distribution using ISSN research.",
+      "Calculate your exact daily protein target in g/day, g/lb, and per meal using ISSN research.",
   },
 };
 
@@ -62,6 +62,20 @@ const proteinFaqs = [
     answer:
       "For individuals at a normal or athletic body fat level, total body weight in kilograms works reliably. If you carry significant excess body fat, using total weight can overestimate protein needs; in that case, estimate your lean mass with our Body Fat Calculator or base intake on your goal weight.",
     category: "Calculation",
+  },
+  {
+    id: 6,
+    question: "How many grams of protein per pound of body weight do I need?",
+    answer:
+      "Most active adults aiming to build or maintain muscle do well at 0.73 to 1.0 grams of protein per pound of body weight per day (1.6 to 2.2 g/kg). During an aggressive calorie deficit, moving closer to 0.9 to 1.1 grams per pound helps preserve lean tissue and control hunger.",
+    category: "Calculation",
+  },
+  {
+    id: 7,
+    question: "Is 200 grams of protein a day safe for healthy adults?",
+    answer:
+      "For healthy adults with normal kidney function, sports nutrition research reviewed by the ISSN shows high-protein diets up to 2.2 to 3.0 g/kg per day are well tolerated. If you weigh around 180 to 200 lb and train regularly, 180 to 200 grams fits inside standard hypertrophy and fat-loss ranges. Anyone with pre-existing kidney disease should follow guidance from a physician.",
+    category: "Safety",
   },
 ];
 
@@ -323,7 +337,11 @@ export default function ProteinIntakeCalculatorPage() {
                     <Link href="/tools/ideal-weight-calculator" className="text-[#FF8C00] underline">
                       Ideal Body Weight Calculator
                     </Link>
-                    , and read{" "}
+                    , and read our{" "}
+                    <Link href="/blog/calorie-deficit-how-to-calculate" className="text-[#FF8C00] underline">
+                      calorie deficit formula guide
+                    </Link>
+                    ,{" "}
                     <Link href="/blog/how-much-protein-build-muscle" className="text-[#FF8C00] underline">
                       how much protein you need to build muscle
                     </Link>{" "}

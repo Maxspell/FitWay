@@ -105,7 +105,8 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "WebSite",
               "name": "FitWay",
-              "url": "https://fitway.best"
+              "alternateName": ["fitway.best", "FitWay Fitness"],
+              "url": "https://fitway.best/"
             }),
           }}
         />

@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import { Scale, Info, CheckCircle2, Heart } from "lucide-react";
+import Link from "next/link";
+import { Scale, Info, CheckCircle2, Heart, ArrowRight, Flame, Beef } from "lucide-react";
 
 export default function IdealWeightCalculator() {
   const [gender, setGender] = useState<"male" | "female">("female");
@@ -226,6 +227,41 @@ export default function IdealWeightCalculator() {
             <Info className="h-4 w-4 shrink-0 text-[#FF8C00] mt-0.5" />
             Ideal body weight formulas are population-level estimates. They do not distinguish between muscle mass and adipose tissue. Athletes and strength trainers may naturally exceed these numbers while remaining exceptionally healthy.
           </p>
+
+          {/* Next Step Action Bar */}
+          <div className="pt-4 border-t border-white/10 space-y-3">
+            <p className="text-xs font-bold uppercase tracking-wider text-gray-300">
+              Next Step: Turn This Number Into a Daily Plan
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <Link
+                href="/tools/calorie-calculator"
+                className="group flex items-center justify-between gap-3 p-3.5 rounded-xl bg-[#FF8C00]/10 border border-[#FF8C00]/30 hover:bg-[#FF8C00]/20 transition-colors"
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <Flame className="w-5 h-5 text-[#FF8C00] shrink-0" aria-hidden="true" />
+                  <div className="min-w-0">
+                    <span className="block text-sm font-bold text-white truncate">Calculate Daily Calories</span>
+                    <span className="block text-[11px] text-gray-300 truncate">Maintenance &amp; fat-loss TDEE</span>
+                  </div>
+                </div>
+                <ArrowRight className="w-4 h-4 text-[#FF8C00] shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/tools/protein-intake-calculator"
+                className="group flex items-center justify-between gap-3 p-3.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors"
+              >
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <Beef className="w-5 h-5 text-emerald-400 shrink-0" aria-hidden="true" />
+                  <div className="min-w-0">
+                    <span className="block text-sm font-bold text-white truncate">Calculate Protein Target</span>
+                    <span className="block text-[11px] text-gray-300 truncate">Exact grams/day &amp; per meal</span>
+                  </div>
+                </div>
+                <ArrowRight className="w-4 h-4 text-gray-300 shrink-0 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
         </div>
       ) : (
         <div className="p-12 border-2 border-dashed border-white/10 rounded-2xl flex flex-col items-center justify-center text-gray-400">
