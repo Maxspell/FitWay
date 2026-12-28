@@ -62,6 +62,13 @@ export default function RootLayout({
         <link rel="preconnect" href="https://api.fitway.best" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://api.fitway.best" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID && (
+          <script
+            async
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID}`}
+            crossOrigin="anonymous"
+          />
+        )}
       </head>
       <body className={inter.className} suppressHydrationWarning>
         <div className="min-h-screen flex flex-col">
@@ -110,15 +117,6 @@ export default function RootLayout({
             }),
           }}
         />
-
-        {/* Google AdSense */}
-        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID && (
-          <Script
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID}`}
-            crossOrigin="anonymous"
-            strategy="afterInteractive"
-          />
-        )}
 
         {/* Google Analytics (deferred until lazyOnload so gtag/js never blocks FCP/LCP) */}
         {process.env.NEXT_PUBLIC_GA_ID && (
