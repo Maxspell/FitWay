@@ -111,14 +111,14 @@ export default function RootLayout({
           }}
         />
 
-        {/* Google AdSense (Temporarily disabled for Lighthouse performance / verification) */}
-        {/* {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID && (
+        {/* Google AdSense */}
+        {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID && (
           <Script
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID}`}
             crossOrigin="anonymous"
             strategy="afterInteractive"
           />
-        )} */}
+        )}
 
         {/* Google Analytics (deferred until lazyOnload so gtag/js never blocks FCP/LCP) */}
         {process.env.NEXT_PUBLIC_GA_ID && (

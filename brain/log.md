@@ -1,6 +1,10 @@
 # Knowledge Base Activity Log
 
 ## 2026-12-28
+- **AdSense Phase 5 Technical Readiness Enabled**:
+  - Uncommented the Google AdSense `<Script>` tag (`adsbygoogle.js`, `strategy="afterInteractive"`, `crossOrigin="anonymous"`) in [layout.tsx](file:///Users/max/Projects/ReactProjects/FitWay/frontend/src/app/layout.tsx) ahead of manual AdSense review submission.
+  - Verified live production endpoints: `https://fitway.best/ads.txt` returns `HTTP/2 200` (`google.com, pub-8295879566072893, DIRECT, f08c47fec0942fa0`), `<meta name="google-adsense-account" content="ca-pub-8295879566072893"/>` renders in HTML, and all legal/trust pages (`/editorial-policy`, `/privacy-policy`, `/terms-of-service`, `/contact`, `/about`, `/tools`) return `HTTP 200`.
+  - Updated Phase 5 checklist in [adsense-approval-plan.md](file:///Users/max/Projects/ReactProjects/FitWay/brain/roadmap/adsense-approval-plan.md). Related: [[frontend/adsense-privacy-policy-compliance]], [[frontend/trust-signals-contacts]].
 - **GSC Dec 18–23 Visibility Spike Breakdown (Item 5)**:
   - Queried raw GSC Search Analytics (`2026-12-18` to `2026-12-23`, sorted by impressions, bypassing the 20-row click-first cap in `gsc-latest.json`).
   - **Top Spike Drivers**: `/tools/ideal-weight-calculator` generated **`8,763` impressions at avg pos `5.0` (`0` clicks)** and `/workouts/beginner-flexibility-mobility-routine-home` generated **`2,759` impressions at avg pos `9.2` (`0` clicks)** — accounting for >80% of the surge.

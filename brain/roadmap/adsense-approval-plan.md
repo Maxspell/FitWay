@@ -131,12 +131,12 @@
 ## Фаза 5: Финальный чеклист перед повторной отправкой заявки
 *Техническая готовность перед нажатием кнопки «Request review» в кабинете AdSense.*
 
-- [ ] **Раскомментировать скрипт Google AdSense в `layout.tsx`**  
-  *Действие*: Активировать тег `<Script>` с `adsbygoogle.js` и проверить отсутствие ошибок блокировки в консоли браузера.
-- [ ] **Проверить отдачу `ads.txt` и метатега `google-adsense-account`**  
-  *Действие*: Убедиться, что `https://fitway.best/ads.txt` отдается без редиректов со статусом 200.
+- [x] **Раскомментировать скрипт Google AdSense в `layout.tsx`**  
+  *Результат (2026-12-28)*: Тег `<Script>` с `adsbygoogle.js` (`strategy="afterInteractive"`, `crossOrigin="anonymous"`) раскомментирован в `frontend/src/app/layout.tsx` (завершение деплоя — после `git push origin main`).
+- [x] **Проверить отдачу `ads.txt` и метатега `google-adsense-account`**  
+  *Результат (2026-12-28)*: `https://fitway.best/ads.txt` отдаётся напрямую со статусом `HTTP/2 200` (`google.com, pub-8295879566072893, DIRECT, f08c47fec0942fa0`), метатег `<meta name="google-adsense-account" content="ca-pub-8295879566072893"/>` присутствует в HTML. Все юридические/трастовые страницы (`/editorial-policy`, `/privacy-policy`, `/terms-of-service`, `/contact`, `/about`, `/tools`) возвращают `HTTP 200`.
 - [ ] **Финальный аудит мобильной версии (Google PageSpeed / Core Web Vitals)**  
-  *Действие*: Убедиться, что CLS < 0.1, LCP < 2.5s, верстка не имеет горизонтального скролла на мобильных устройствах.
+  *Действие*: После деплоя с активным `adsbygoogle.js` убедиться, что CLS < 0.1, LCP < 2.5s, нет ошибок в консоли и горизонтального скролла на мобильных устройствах.
 - [ ] **Отправка заявки на пересмотр в панели Google AdSense**  
   *Дата отправки*: `[Заполнить при отправке]`  
   *Результат*: `[В ожидании / Одобрено]`
